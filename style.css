@@ -292,7 +292,6 @@ body {
   gap: 15px;
 }
 
-
 .skill-list span {
   padding: 12px 24px;
   background-color: #ffffff;
@@ -312,7 +311,6 @@ body {
   transform: translateY(-4px);
   box-shadow: 0 5px 12px rgba(57, 136, 201, 0.2);
 }
-
 
 /* =========================
    自己紹介
